@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="8a19d121-0138-41aa-badc-63147a423b28" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/.mvn/wrapper/maven-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/com/example/tiendaartesania/HelloServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/AbstractDAOImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/CategoriasDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/CategoriasDAOImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/PedidoDAOImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/PedidosDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/ProductoDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/ProductoDAOImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/ProveedorDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/ProveedorDAOImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/UsuarioDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/UsuarioDAOImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/dao/database.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/model/Categorias.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/model/Pedidos.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/model/Producto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/model/Proveedor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/model/Usuario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/servlet/ProductosServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/servlet/ProveedoresServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/servlet/UsuariosServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/java/org/utils/Utils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tema02/tienda-artesania/src/main/webapp/index.jsp" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="35q3ag1CB00q12mJUnFUSJgl7rK" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/sierr/DAWES",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
+        <option value="bundled-js-predefined-d6986cc7102b-b598e85cdad2-JavaScript-IU-252.25557.131" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8a19d121-0138-41aa-badc-63147a423b28" name="Changes" comment="" />
+      <created>1763823839525</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763823839525</updated>
+      <workItem from="1763823840681" duration="54000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

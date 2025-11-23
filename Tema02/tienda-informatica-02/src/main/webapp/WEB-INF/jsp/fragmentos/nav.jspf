@@ -1,0 +1,9 @@
+<!-- Menu Navigation Bar -->
+<nav class="menu">
+    <a href="${pageContext.request.contextPath}/index.jsp">HOME</a>
+    <a href="${pageContext.request.contextPath}/tienda/fabricantes">Frabricantes</a>
+    <a href="${pageContext.request.contextPath}/tienda/productos">Producto</a>
+    <div class="menu-log">
+        <a href="#login">LOGIN</a>
+    </div>
+</nav>
