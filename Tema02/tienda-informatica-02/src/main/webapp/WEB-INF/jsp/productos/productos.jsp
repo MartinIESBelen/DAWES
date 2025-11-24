@@ -15,11 +15,15 @@
 			display: block;
 			clear: both;
 		}
+        <%@ include file="/WEB-INF/jsp/fragmentos/estilos.jspf" %>
 	</style>
 </head>
 <body>
-<body>
+<!-- Header Section -->
+<%@ include file="/WEB-INF/jsp/fragmentos/header.jspf" %>
 
+<!-- Menu Navigation Bar -->
+<%@ include file="/WEB-INF/jsp/fragmentos/nav.jspf" %>
 	<div id="contenedora" style="float:none; margin: 0 auto;width: 900px;" >
 		<div class="clearfix">
 			<div style="float: left; width: 50%">
@@ -90,6 +94,6 @@
 		No hay registros de producto
 	<% } %>
 	</div>
-</body>
+<%@ include file="/WEB-INF/jsp/fragmentos/footer.jspf" %>
 </body>
 </html>

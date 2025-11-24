@@ -129,16 +129,22 @@ public class ProductosServlet extends HttpServlet {
 			throws ServletException, IOException {
 		
 		RequestDispatcher dispatcher;
-		String __method__ = request.getMethod();
+		String __method__ = request.getParameter("__method__");
 		
 		if (__method__ == null) {
 			// Crear uno nuevo
-			ProductoDAO fabDAO = new ProductoDAOImpl();
+			ProductoDAO proDAO = new ProductoDAOImpl();
 			
 			String nombre = request.getParameter("nombre");
-			Producto nuevoFab = new Producto();
-			nuevoFab.setNombre(nombre);
-			fabDAO.create(nuevoFab);			
+            String precio = request.getParameter("precio");
+            String idFabricante = request.getParameter("codFab");
+
+			Producto nuevoPro = new Producto();
+			nuevoPro.setNombre(nombre);
+            nuevoPro.setPrecio(Double.parseDouble(precio));
+            nuevoPro.setCodigo_fabricante(Integer.parseInt(idFabricante));
+
+			proDAO.create(nuevoPro);
 			
 		} else if (__method__ != null && "put".equalsIgnoreCase(__method__)) {			
 			// Actualizar uno existente

@@ -43,9 +43,7 @@ public class ProductoDAOImpl extends AbstractDAOImpl implements ProductoDAO{
             if (rsGenKeys.next()) 
             	producto.setIdProducto(rsGenKeys.getInt(1));
                       
-		} catch (SQLException e) {
-			e.printStackTrace();
-		} catch (ClassNotFoundException e) {
+		} catch (SQLException | ClassNotFoundException e) {
 			e.printStackTrace();
 		} finally {
             closeDb(conn, ps, rs);

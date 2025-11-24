@@ -3,7 +3,11 @@
     <a href="${pageContext.request.contextPath}/index.jsp">HOME</a>
     <a href="${pageContext.request.contextPath}/tienda/fabricantes">Frabricantes</a>
     <a href="${pageContext.request.contextPath}/tienda/productos">Producto</a>
+    <a href="${pageContext.request.contextPath}/tienda/usuarios">Usuarios</a>
     <div class="menu-log">
-        <a href="#login">LOGIN</a>
+        <a href="${pageContext.request.contextPath}/tienda/usuarios/login">LOGIN</a>
+    </div>
+    <div class="menu-logOut">
+        <a href="${pageContext.request.contextPath}/tienda/usuarios/logout">Cerrar sesión</a>
     </div>
 </nav>
